@@ -1,0 +1,10 @@
+streamlit
+anthropic
+pandas
+matplotlib
+seaborn
+openpyxl
+pdfplumber
+python-docx
+python-dotenv
+numpy
